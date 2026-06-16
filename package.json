@@ -1,0 +1,20 @@
+{
+  "name": "atlys-air-arcade",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "shot": "node tools/shot.mjs"
+  },
+  "dependencies": {
+    "postprocessing": "^6.39.1",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "puppeteer": "^23.0.0",
+    "vite": "^6.0.0"
+  }
+}
